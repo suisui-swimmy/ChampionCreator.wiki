@@ -1,4 +1,4 @@
-# [ChampionCreator](https://suisui-swimmy.github.io/ChampionCreator/)
+# [ChampionCreator](https://championcreator.suisui-swimmy.com/)
 
 ![logo](./usage-images/logo.png)
 
